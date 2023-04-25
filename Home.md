@@ -12,11 +12,23 @@ MAC venv toimii heti.
 
 ![Screenshot 2023-04-24 at 12 13 22](https://user-images.githubusercontent.com/122267866/233953115-2d102506-5c09-4dcf-8231-55986c2353eb.png)
 
-## PyQt6-kirjastojen asennus
+## PyQt6-kirjastojen asennus 
 PyQt6 on työpöytäsovellusten luomiseen tarkoitettu kirjasto, joka hyödyntää Qt Designer -ohjelmalla piirrettyjä käyttöliittymiä.
 
+### Vanha Mac tai Windows
 Varsinainen kirjasto asennetaan komennolla `pip install PyQt6` ja työkalut `pip install pyqt6-tools`
 
 Qt Designer-ohjelma, jolla käyttöliittymät luodaan löytyy virtuaaliympäristön hakemistossa `Lib\site-packages\qt6_applications\Qt\bin\designer.exe`
+
+### Uudempi Mac
+PyQt6 ei toimi uudemmissa Macin koneissa. Pitää huijata konetta huonommaksi.
+Avaa VScode  suorita terminaalissa seuraavat käskyt `intel` sen jälkeen "source venv/bin/activate" jotta saat venvin.
+Kun haluat käyttää toolsia suorita terminaaliin "pyqt6-tools designer".
+Aja koodi laittamalla terminaali esim. "python app.py"
+Terminaaliin "'arch" näyttää onko käytössä mac (arm64) vai intel (i386)
+python -V = kertoo mikä Python versio on käytössä python -V
+
+
+
 
  
