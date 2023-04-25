@@ -22,11 +22,12 @@ Qt Designer-ohjelma, jolla käyttöliittymät luodaan löytyy virtuaaliympärist
 
 ### Uudempi Mac
 PyQt6 ei toimi uudemmissa Macin koneissa. Pitää huijata konetta huonommaksi.
-Avaa VScode  suorita terminaalissa seuraavat käskyt `intel` sen jälkeen "source venv/bin/activate" jotta saat venvin.
-Kun haluat käyttää toolsia suorita terminaaliin "pyqt6-tools designer".
-Aja koodi laittamalla terminaali esim. "python app.py"
-Terminaaliin "'arch" näyttää onko käytössä mac (arm64) vai intel (i386)
-python -V = kertoo mikä Python versio on käytössä python -V
+Avaa VScode  suorita terminaalissa seuraavat käskyt 
+- `intel` sen jälkeen "source venv/bin/activate" jotta saat venvin.
+- Kun haluat käyttää toolsia suorita terminaaliin "pyqt6-tools designer".
+- Aja koodi laittamalla terminaali esim. "python app.py"
+- Terminaaliin "'arch" näyttää onko käytössä mac (arm64) vai intel (i386)
+- python -V = kertoo mikä Python versio on käytössä python -V
 
 
 
