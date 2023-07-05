@@ -1,4 +1,4 @@
-- Ensimmäisen kerran koneella laita terminaaliin `pyqt6-tools designer`
+- Editing Qt Designerin avaaminen. Terminaaliin käskyt `intel` ja `pyqt6-tools designer` (ongelmia? kts. PyQt6-kirjastojen asennus - uudempi Mac)
 
 - Luo uusi MainWindow tai jatka vanhaa
 
