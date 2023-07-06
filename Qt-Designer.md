@@ -7,12 +7,27 @@
 
 ![Screenshot 2023-04-26 at 16 05 39](https://user-images.githubusercontent.com/122267866/234583992-56747e35-f328-4850-bbb5-a2fff0e5d290.png)
 
-- 1. nameLineEdit on objekti ja se on luokan 2. QLineEdit jäsen. Luokka alkaa aina isolla. Ei ole käytössä alaviivoja. Seuraava sana alkaa aina isolla
-
-![fd](https://user-images.githubusercontent.com/122267866/234580434-5a3c4c8e-258e-45da-b360-12c64a5ccf15.png)
+- nameLineEdit (1) on objekti ja se on luokan QLineEdit (2) jäsen. Luokka alkaa aina isolla. Ei ole käytössä alaviivoja. Seuraava sana alkaa aina isolla
 
 
 
+
+
+
+
+
+## Valikon tekeminen
+
+- Voit tehdä omia valikoita (1)
+- Tiedoston alle voi tehdä alavalikoita esim. Sulje, Asetukset -> Kieli, Tulosta..., Yötila
+- Aina jos toiminta avaa dialogia ikkunan tekstin perässä pitäisi olla 3kpl pisteitä. Esim. Tulosta… Jos menee vain lisävalikkoon ei tarvitse olla pisteitä.
+- Aina pitää olla mainwindow, ei voi tehdä pelkästään dialogi ikkunaa.
+
+<img width="309" alt="Screenshot 2023-07-06 at 19 24 45" src="https://github.com/annikul/FitnessGUI/assets/122267866/5a49991e-78f4-4b59-bb0c-14adafcdc467">
+ s### Yötila
+-
+
+<img width="452" alt="Screenshot 2023-07-06 at 19š 39 53" src="https://github.com/annikul/FitnessGUI/assets/122267866/920cf158-1554-41d3-a027-6c67ea59449e">
 
 
 
