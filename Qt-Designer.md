@@ -24,7 +24,8 @@
 - Aina pitää olla mainwindow, ei voi tehdä pelkästään dialogi ikkunaa.
 
 <img width="309" alt="Screenshot 2023-07-06 at 19 24 45" src="https://github.com/annikul/FitnessGUI/assets/122267866/5a49991e-78f4-4b59-bb0c-14adafcdc467">
- s### Yötila
+
+### Yötila
 -
 
 <img width="452" alt="Screenshot 2023-07-06 at 19š 39 53" src="https://github.com/annikul/FitnessGUI/assets/122267866/920cf158-1554-41d3-a027-6c67ea59449e">
