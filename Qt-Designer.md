@@ -37,8 +37,11 @@
 
 ![Screenshot 2023-07-06 at 10 41 55](https://github.com/annikul/FitnessGUI/assets/122267866/0ebea504-52ec-4505-991e-11561e309a07)
 
+- (1.) Label. (2.) Combo box. (3. ja 4.) Push Button
 
 ![Screenshot 2023-07-06 at 12 35 33](https://github.com/annikul/FitnessGUI/assets/122267866/535246b9-0560-47cc-8f25-c4a934fd623e)
+
+- Nimeä kaikki kohdat selkeästi sen mukaan mitä ne tekevät.
 
 ![Screenshot 2023-07-06 at 12 35 38](https://github.com/annikul/FitnessGUI/assets/122267866/d3daef1c-2348-4b70-8d1a-80be2631d757)
 
