@@ -31,5 +31,12 @@
 
 <img width="391" alt="Screenshot 2023-07-06 at 19 43 52" src="https://github.com/annikul/FitnessGUI/assets/122267866/aa07d6b9-3687-489b-ab86-c06a75f8461f">
 
+### Dialogi ikkunan ulkonäön tekeminen
+- Valitse New Form. Vasen ylä nurkka.
+- (1.) Valitse Dialog without Buttons. Greate. Aukeaa uusi ikkuna. (nappuloilla olevassa dialogi ikkunassa nappulat ovat yleensä väärässä paikassa) 
+
+![Screenshot 2023-07-06 at 10 41 55](https://github.com/annikul/FitnessGUI/assets/122267866/0ebea504-52ec-4505-991e-11561e309a07)
 
 
+![Screenshot 2023-07-06 at 12 35 33](https://github.com/annikul/FitnessGUI/assets/122267866/4f5d1e61-b2ea-4369-8fab-0da4aadbc694)
+![Screenshot 2023-07-06 at 12 35 38](https://github.com/annikul/FitnessGUI/assets/122267866/d190a531-581d-448f-a676-1d64dc6e7ef7)
