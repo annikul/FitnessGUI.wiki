@@ -26,9 +26,10 @@
 <img width="309" alt="Screenshot 2023-07-06 at 19 24 45" src="https://github.com/annikul/FitnessGUI/assets/122267866/5a49991e-78f4-4b59-bb0c-14adafcdc467">
 
 ### Yötila
--
+- Checkable (1.) kohtaan ruksi jos haluat käyttäjä saa valita käyttääkö ominaisuutta vai ei.
+- (2.) toiminnon pikanäppäimet
 
-<img width="452" alt="Screenshot 2023-07-06 at 19š 39 53" src="https://github.com/annikul/FitnessGUI/assets/122267866/920cf158-1554-41d3-a027-6c67ea59449e">
+<img width="391" alt="Screenshot 2023-07-06 at 19 43 52" src="https://github.com/annikul/FitnessGUI/assets/122267866/aa07d6b9-3687-489b-ab86-c06a75f8461f">
 
 
 
