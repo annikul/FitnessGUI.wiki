@@ -35,7 +35,7 @@
 - Valitse New Form. Vasen ylä nurkka.
 - (1.) Valitse Dialog without Buttons. Greate. Aukeaa uusi ikkuna. (nappuloilla olevassa dialogi ikkunassa nappulat ovat yleensä väärässä paikassa) 
 
-![Screenshot 2023-07-06 at 10 41 55](https://github.com/annikul/FitnessGUI/assets/122267866/0ebea504-52ec-4505-991e-11561e309a07)
+![Screenshot 2023-07-06 at 10 41 55](https://github.com/annikul/FitnessGUI/assets/122267866/07e74381-f63e-4829-b47d-eb7859a0da10)
 
 - (1.) Label. (2.) Combo box. (3. ja 4.) Push Button
 
