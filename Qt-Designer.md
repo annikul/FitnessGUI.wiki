@@ -38,5 +38,7 @@
 ![Screenshot 2023-07-06 at 10 41 55](https://github.com/annikul/FitnessGUI/assets/122267866/0ebea504-52ec-4505-991e-11561e309a07)
 
 
-![Screenshot 2023-07-06 at 12 35 33](https://github.com/annikul/FitnessGUI/assets/122267866/4f5d1e61-b2ea-4369-8fab-0da4aadbc694)
-![Screenshot 2023-07-06 at 12 35 38](https://github.com/annikul/FitnessGUI/assets/122267866/d190a531-581d-448f-a676-1d64dc6e7ef7)
+![Screenshot 2023-07-06 at 12 35 33](https://github.com/annikul/FitnessGUI/assets/122267866/535246b9-0560-47cc-8f25-c4a934fd623e)
+
+![Screenshot 2023-07-06 at 12 35 38](https://github.com/annikul/FitnessGUI/assets/122267866/d3daef1c-2348-4b70-8d1a-80be2631d757)
+
